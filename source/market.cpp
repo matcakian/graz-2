@@ -281,7 +281,7 @@ std::int64_t h(const int64_t& d, const int64_t& s) {
 
 	// Now d < 0, so max(d, 0) is 0. Clamping s to be nonnegative does not change the result,
 	// and adding numbers of opposite signs cannot overflow.
-	return std::max(d + std::max(s, 0LL), 0LL);
+	return std::max(d + std::max(s, std::int64_t{0}), std::int64_t{0});
 }
 
 } // namespace
