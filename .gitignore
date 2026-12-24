@@ -1,0 +1,13 @@
+# Ignores CMake build folders, such as build/ and build-debug/.
+/build*/
+# Ignores the build folders that CLion creates.
+/cmake-build-*/
+# Ignores personal CMake presets, which are specific to one machine.
+/CMakeUserPresets.json
+# Ignores the compilation database, which editors use and CMake generates.
+/compile_commands.json
+# Ignores the index that clangd creates.
+/.cache/
+# Ignores the folder settings that macOS Finder creates.
+.DS_Store
+Testing
